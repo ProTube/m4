@@ -32,5 +32,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add streams/ playlist.m3u
-          git diff --staged --quiet || git commit -m "Auto-update Xtream playlist & m3u8 wrappers"
-          git push
+          git diff --staged --quiet || (git commit -m "Auto-update Xtream playlist & m3u8 wrappers" && git pull --rebase --autostash origin main && git push origin main)
