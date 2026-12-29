@@ -7,7 +7,7 @@ import urllib.request
 XTREAM_BASE = "http://5gtv.online:80"
 USERNAME = "164882"
 PASSWORD = "828282"
-EXTENSION = "m3u8"  # "m3u8" ya "ts"
+EXTENSION = "ts"  # "m3u8" ya "ts"
 BANDWIDTH = "5550000"
 
 # Apne GitHub repo ka raw URL
