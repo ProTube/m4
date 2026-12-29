@@ -1,0 +1,36 @@
+name: Update Xtream M3U8 Playlist
+
+on:
+  push:
+    paths:
+      - "generate_xtream.py"
+      - ".github/workflows/update.yml"
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate Xtream M3U8 files
+        run: python generate_xtream.py
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add streams/ playlist.m3u
+          git diff --staged --quiet || git commit -m "Auto-update Xtream playlist & m3u8 wrappers"
+          git push
