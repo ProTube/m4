@@ -11,7 +11,7 @@ EXTENSION = "m3u8"  # "m3u8" ya "ts"
 BANDWIDTH = "5550000"
 
 # Apne GitHub repo ka raw URL
-GITHUB_RAW_BASE = "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/refs/heads/main/streams"
+GITHUB_RAW_BASE = "https://raw.githubusercontent.com/ProTube/m4/refs/heads/main/streams"
 
 OUT_DIR = "streams"
 MASTER_M3U = "playlist.m3u"
