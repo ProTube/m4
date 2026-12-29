@@ -61,28 +61,35 @@ def main():
         # Direct Xtream stream URL
         stream_url = f"{base}/live/{enc_user}/{enc_pass}/{stream_id}.{EXTENSION}"
 
-        # Individual .m3u8 wrapper file
-        m3u8_content = (
-            "#EXTM3U\n"
-            "#EXT-X-VERSION:3\n"
-            f"#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH={BANDWIDTH}\n"
-            f"{stream_url}\n"
-        )
+        # Agar EXTENSION "m3u8" ho to HLS wrapper banega, warna "ts" ke liye clean .m3u wrapper
+        if EXTENSION.lower() == "m3u8":
+            wrapper_ext = "m3u8"
+            wrapper_content = (
+                "#EXTM3U\n"
+                "#EXT-X-VERSION:3\n"
+                f"#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH={BANDWIDTH}\n"
+                f"{stream_url}\n"
+            )
+            playlist_link = f"{GITHUB_RAW_BASE.rstrip('/')}/{stream_id}.{wrapper_ext}"
+        else:
+            wrapper_ext = "m3u"
+            wrapper_content = f"#EXTM3U\n{stream_url}\n"
+            # .ts ke liye playlist.m3u mein direct stream URL sabse reliable hota hai
+            playlist_link = stream_url
 
-        with open(os.path.join(OUT_DIR, f"{stream_id}.m3u8"), "w", encoding="utf-8") as f:
-            f.write(m3u8_content)
+        with open(os.path.join(OUT_DIR, f"{stream_id}.{wrapper_ext}"), "w", encoding="utf-8") as f:
+            f.write(wrapper_content)
 
-        raw_link = f"{GITHUB_RAW_BASE.rstrip('/')}/{stream_id}.m3u8"
         m3u_lines.append(
             f'#EXTINF:-1 tvg-id="{epg_id}" tvg-name="{name}" tvg-logo="{logo}" group-title="{group}",{name}'
         )
-        m3u_lines.append(raw_link)
+        m3u_lines.append(playlist_link)
         count += 1
 
     with open(MASTER_M3U, "w", encoding="utf-8") as f:
         f.write("\n".join(m3u_lines) + "\n")
 
-    print(f"Done! {count} Xtream channels aur .m3u8 files generate ho gayi.")
+    print(f"Done! {count} Xtream channels aur wrapper files generate ho gayi.")
 
 if __name__ == "__main__":
     main()
