@@ -761,8 +761,8 @@ http://5gtv.online:80/live/164882/828282/101017.ts
 http://5gtv.online:80/live/164882/828282/56260.ts
 #EXTINF:-1 tvg-id="101020" tvg-name="IN | PB | TABBAR HITS HD" tvg-logo="" group-title="INDIA PUNJABI",IN | PB | TABBAR HITS HD
 http://5gtv.online:80/live/164882/828282/101020.ts
-#EXTINF:-1 tvg-id="162658" tvg-name="IN | PB | INDOOZ TV" tvg-logo="https://logo.timdb.site:2053/logo/indoztv1.png" group-title="INDIA PUNJABI",IN | PB | INDOOZ TV
-http://5gtv.online:80/live/164882/828282/162658.ts
+#EXTINF:-1 tvg-id="100997" tvg-name="IN | PB | PUNJABI SHORTS HD" tvg-logo="https://yt3.ggpht.com/a/AGF-l7-5gtHlonL_XgPRJmD9z0Juwu4mOsGaiW2JBw=s200-c-k-c0xffffffff-no-rj-mo" group-title="INDIA PUNJABI",IN | PB | PUNJABI SHORTS HD
+http://5gtv.online:80/live/164882/828282/100997.ts
 #EXTINF:-1 tvg-id="100992" tvg-name="IN | PB | WORLD PUNJABI" tvg-logo="https://image.roku.com/developer_channels/prod/b0a69bb9dc7b815fb64735a8d2d44f83743637abc4908c356c1d8a81607134f5.png" group-title="INDIA PUNJABI",IN | PB | WORLD PUNJABI
 http://5gtv.online:80/live/164882/828282/100992.ts
 #EXTINF:-1 tvg-id="162653" tvg-name="IN | PB | WAH PUNJABI" tvg-logo="http://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/678ea5b5-303a-4102-b1bc-fa75e0dba214.jpg" group-title="INDIA PUNJABI",IN | PB | WAH PUNJABI
@@ -791,8 +791,6 @@ http://5gtv.online:80/live/164882/828282/100999.ts
 http://5gtv.online:80/live/164882/828282/94101.ts
 #EXTINF:-1 tvg-id="101012" tvg-name="IN | PB | DD PUBJABI" tvg-logo="https://static.epg.best/in/DDPunjabi.in.png" group-title="INDIA PUNJABI",IN | PB | DD PUBJABI
 http://5gtv.online:80/live/164882/828282/101012.ts
-#EXTINF:-1 tvg-id="162662" tvg-name="IN | PB | THE PUNJABI TALKS" tvg-logo="https://yt3.ggpht.com/cRK8tkxi77mRoQRRtPu1-AE9KD-hu_RcVMlGg-zSq3WhrEpAHdUV1tOayItdT3PfBlTHVJxJ=s900-c-k-c0x00ffffff-no-rj" group-title="INDIA PUNJABI",IN | PB | THE PUNJABI TALKS
-http://5gtv.online:80/live/164882/828282/162662.ts
 #EXTINF:-1 tvg-id="101010" tvg-name="IN | PB | AKAAL TV" tvg-logo="https://logo.timdb.site:2053/logo/akaal.png" group-title="INDIA PUNJABI",IN | PB | AKAAL TV
 http://5gtv.online:80/live/164882/828282/101010.ts
 #EXTINF:-1 tvg-id="101006" tvg-name="IN | PB | CHARDIKILA TV" tvg-logo="https://static.epg.best/in/ChardiklaTimeTV.in.png" group-title="INDIA PUNJABI",IN | PB | CHARDIKILA TV
@@ -803,8 +801,6 @@ http://5gtv.online:80/live/164882/828282/101021.ts
 http://5gtv.online:80/live/164882/828282/100996.ts
 #EXTINF:-1 tvg-id="primenews.in" tvg-name="IN | PB | PRIME ASIA" tvg-logo="https://yt3.ggpht.com/a/AGF-l7-5gtHlonL_XgPRJmD9z0Juwu4mOsGaiW2JBw=s200-c-k-c0xffffffff-no-rj-mo" group-title="INDIA PUNJABI",IN | PB | PRIME ASIA
 http://5gtv.online:80/live/164882/828282/94100.ts
-#EXTINF:-1 tvg-id="100997" tvg-name="IN | PB | PRIME ASIA." tvg-logo="https://yt3.ggpht.com/a/AGF-l7-5gtHlonL_XgPRJmD9z0Juwu4mOsGaiW2JBw=s200-c-k-c0xffffffff-no-rj-mo" group-title="INDIA PUNJABI",IN | PB | PRIME ASIA.
-http://5gtv.online:80/live/164882/828282/100997.ts
 #EXTINF:-1 tvg-id="94105" tvg-name="IN | PB | SIKH CHANNEL" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d8/Sikh_Channel_logo.png/150px-Sikh_Channel_logo.png" group-title="INDIA PUNJABI",IN | PB | SIKH CHANNEL
 http://5gtv.online:80/live/164882/828282/94105.ts
 #EXTINF:-1 tvg-id="balleballe.in" tvg-name="IN | PB | BALLE BALLE HD" tvg-logo="https://logo.timdb.site:2053/logo/balle.png" group-title="INDIA PUNJABI MUSIC",IN | PB | BALLE BALLE HD
@@ -851,6 +847,10 @@ http://5gtv.online:80/live/164882/828282/100990.ts
 http://5gtv.online:80/live/164882/828282/101016.ts
 #EXTINF:-1 tvg-id="101009" tvg-name="IN | PB | MH ONE NEWS" tvg-logo="https://mhone.in/wp-content/uploads/2026/02/logo_6657fd2fafbc20-72263395.png" group-title="INDIA PUNJABI NEWS",IN | PB | MH ONE NEWS
 http://5gtv.online:80/live/164882/828282/101009.ts
+#EXTINF:-1 tvg-id="162658" tvg-name="IN | PB | GTC NEWS HD" tvg-logo="" group-title="INDIA PUNJABI NEWS",IN | PB | GTC NEWS HD
+http://5gtv.online:80/live/164882/828282/162658.ts
+#EXTINF:-1 tvg-id="162662" tvg-name="IN | PB | DAILY POST NEWS HD" tvg-logo="" group-title="INDIA PUNJABI NEWS",IN | PB | DAILY POST NEWS HD
+http://5gtv.online:80/live/164882/828282/162662.ts
 #EXTINF:-1 tvg-id="116831" tvg-name="====== INDIA ORIYA =======" tvg-logo="https://cdn.countryflags.com/thumbs/india/flag-3d-round-250.png" group-title="INDIA ORIYA",====== INDIA ORIYA =======
 http://5gtv.online:80/live/164882/828282/116831.ts
 #EXTINF:-1 tvg-id="colorsoriya.in" tvg-name="IN | ORIYA | COLORS ORIYA" tvg-logo="https://static.epg.best/in/ColorsOriya.in.png" group-title="INDIA ORIYA",IN | ORIYA | COLORS ORIYA
