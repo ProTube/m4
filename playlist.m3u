@@ -713,6 +713,8 @@ http://5gtv.online:80/live/164882/828282/101892.ts
 http://5gtv.online:80/live/164882/828282/101890.ts
 #EXTINF:-1 tvg-id="tv9marathi.in" tvg-name="IN | MR | TV9 MARATHI HD" tvg-logo="https://d282wbz2keffpz.cloudfront.net/wp-content/uploads/2018/04/16001830/TV9_MARATHI-wecompress.com_.png" group-title="INDIA MARATHI",IN | MR | TV9 MARATHI HD
 http://5gtv.online:80/live/164882/828282/101891.ts
+#EXTINF:-1 tvg-id="skysportsnews.uk" tvg-name="IN | MR | NDTV HD" tvg-logo="" group-title="INDIA MARATHI",IN | MR | NDTV HD
+http://5gtv.online:80/live/164882/828282/85602.ts
 #EXTINF:-1 tvg-id="colorsgujarati.in" tvg-name="IN | GJ | COLORS GUJARATI" tvg-logo="https://static.epg.best/in/ColorsGujarati.in.png" group-title="INDIA GUJARATI",IN | GJ | COLORS GUJARATI
 http://5gtv.online:80/live/164882/828282/101922.ts
 #EXTINF:-1 tvg-id="colorsgujarati.in" tvg-name="IN | GJ | COLORS GUJARATI HD" tvg-logo="https://static.epg.best/in/ColorsGujarati.in.png" group-title="INDIA GUJARATI",IN | GJ | COLORS GUJARATI HD
