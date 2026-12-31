@@ -1147,7 +1147,7 @@ http://5gtv.online:80/live/164882/828282/56408.ts
 http://5gtv.online:80/live/164882/828282/56417.ts
 #EXTINF:-1 tvg-id="56472" tvg-name="PK || GREEN ENTERTAINEMENT" tvg-logo="https://greenentertainment.tv/wp-content/uploads/2022/11/Green-Ent-Logo.png" group-title="PAKISTAN ENTERTAINMENT",PK || GREEN ENTERTAINEMENT
 http://5gtv.online:80/live/164882/828282/56472.ts
-#EXTINF:-1 tvg-id="56470" tvg-name="PK || GREEN ENTERTAINEMENT HD" tvg-logo="https://greenentertainment.tv/wp-content/uploads/2022/11/Green-Ent-Logo.png" group-title="PAKISTAN ENTERTAINMENT",PK || GREEN ENTERTAINEMENT HD
+#EXTINF:-1 tvg-id="56470" tvg-name="PK || MUN TV HD" tvg-logo="" group-title="PAKISTAN ENTERTAINMENT",PK || MUN TV HD
 http://5gtv.online:80/live/164882/828282/56470.ts
 #EXTINF:-1 tvg-id="56448" tvg-name="PK || AAN HD" tvg-logo="https://play-lh.googleusercontent.com/f6hUDFwl7zmfsvxfDj2hqWkfv2sPYpycb_WBDBGSMoNCrGzhpC9MHg9ygYK8nKgTDLMK=w600-h300-pc0xffffff-pd" group-title="PAKISTAN ENTERTAINMENT",PK || AAN HD
 http://5gtv.online:80/live/164882/828282/56448.ts
@@ -1177,11 +1177,11 @@ http://5gtv.online:80/live/164882/828282/56463.ts
 http://5gtv.online:80/live/164882/828282/56409.ts
 #EXTINF:-1 tvg-id="ptvglobal.pk" tvg-name="PK || PTV GLOBAL" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e0/PTV_Global_logo.png" group-title="PAKISTAN ENTERTAINMENT",PK || PTV GLOBAL
 http://5gtv.online:80/live/164882/828282/56456.ts
-#EXTINF:-1 tvg-id="ptvhome.pk" tvg-name="PK || PTV NATIONAL" tvg-logo="https://www.lyngsat-logo.com/logo/tv/pp/ptv_national_pk.png" group-title="PAKISTAN ENTERTAINMENT",PK || PTV NATIONAL
+#EXTINF:-1 tvg-id="ptvhome.pk" tvg-name="PK || IN PLUS HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/pp/ptv_national_pk.png" group-title="PAKISTAN ENTERTAINMENT",PK || IN PLUS HD
 http://5gtv.online:80/live/164882/828282/56423.ts
 #EXTINF:-1 tvg-id="ptvnews.pk" tvg-name="PK || PTV NEWS" tvg-logo="https://static.epg.best/pk/PTVNews.pk.png" group-title="PAKISTAN NEWS",PK || PTV NEWS
 http://5gtv.online:80/live/164882/828282/56454.ts
-#EXTINF:-1 tvg-id="56429" tvg-name="PK || ATV" tvg-logo="https://www.lyngsat-logo.com/logo/tv/aa/atv_pk.png" group-title="PAKISTAN ENTERTAINMENT",PK || ATV
+#EXTINF:-1 tvg-id="56429" tvg-name="PK || M ENTERTAINEMENT HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/aa/atv_pk.png" group-title="PAKISTAN ENTERTAINMENT",PK || M ENTERTAINEMENT HD
 http://5gtv.online:80/live/164882/828282/56429.ts
 #EXTINF:-1 tvg-id="56435" tvg-name="PK || ROHI NEWS" tvg-logo="http://www.tv-logo.com/pt-data/uploads/images/logo/rohi_tv.jpg" group-title="PAKISTAN NEWS",PK || ROHI NEWS
 http://5gtv.online:80/live/164882/828282/56435.ts
