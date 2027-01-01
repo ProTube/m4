@@ -839,21 +839,21 @@ http://5gtv.online:80/live/164882/828282/93233.ts
 http://5gtv.online:80/live/164882/828282/100998.ts
 #EXTINF:-1 tvg-id="101019" tvg-name="IN | PB | ZEE PUNJABI-NEWS" tvg-logo="https://static.epg.best/in/ZeeNews.in.png" group-title="INDIA PUNJABI NEWS",IN | PB | ZEE PUNJABI-NEWS
 http://5gtv.online:80/live/164882/828282/101019.ts
-#EXTINF:-1 tvg-id="safaritv.in" tvg-name="IN | PB | NEWS 18 PUNJABI" tvg-logo="https://static.epg.best/in/News18PunjabHaryanaHimachal.in.png" group-title="INDIA PUNJABI NEWS",IN | PB | NEWS 18 PUNJABI
+#EXTINF:-1 tvg-id="safaritv.in" tvg-name="IN | PB | NEWS 18 PUNJABI" tvg-logo="https://logo.timdb.site:2053/logo/IR/news18_punjabi.png" group-title="INDIA PUNJABI NEWS",IN | PB | NEWS 18 PUNJABI
 http://5gtv.online:80/live/164882/828282/101014.ts
-#EXTINF:-1 tvg-id="news18punjabharyanahimachal.in" tvg-name="IN | PB | NEWS 18-PUNJABI" tvg-logo="https://static.epg.best/in/News18PunjabHaryanaHimachal.in.png" group-title="INDIA PUNJABI NEWS",IN | PB | NEWS 18-PUNJABI
+#EXTINF:-1 tvg-id="news18punjabharyanahimachal.in" tvg-name="IN | PB | NEWS 18-PUNJABI" tvg-logo="https://logo.timdb.site:2053/logo/IR/news18_punjab.png" group-title="INDIA PUNJABI NEWS",IN | PB | NEWS 18-PUNJABI
 http://5gtv.online:80/live/164882/828282/94110.ts
-#EXTINF:-1 tvg-id="101013" tvg-name="IN | PB | ABP SANJHA" tvg-logo="https://static.epg.best/in/ABPNews.in.png" group-title="INDIA PUNJABI NEWS",IN | PB | ABP SANJHA
+#EXTINF:-1 tvg-id="101013" tvg-name="IN | PB | ABP SANJHA" tvg-logo="https://logo.timdb.site:2053/logo/IR/ABP_PUNJABI.png" group-title="INDIA PUNJABI NEWS",IN | PB | ABP SANJHA
 http://5gtv.online:80/live/164882/828282/101013.ts
-#EXTINF:-1 tvg-id="100990" tvg-name="IN | PB | INDIA NEWS PUNJABI" tvg-logo="https://static.epg.best/in/IndiaNewsHaryana.in.png" group-title="INDIA PUNJABI NEWS",IN | PB | INDIA NEWS PUNJABI
+#EXTINF:-1 tvg-id="100990" tvg-name="IN | PB | INDIA NEWS PUNJABI" tvg-logo="https://logo.timdb.site:2053/logo/IR/IN_news_Punjab.png" group-title="INDIA PUNJABI NEWS",IN | PB | INDIA NEWS PUNJABI
 http://5gtv.online:80/live/164882/828282/100990.ts
-#EXTINF:-1 tvg-id="101016" tvg-name="IN | PB | LIVING INDIA-NEWS" tvg-logo="https://media.licdn.com/dms/image/v2/C4D0BAQH9ZCWLShzMKQ/company-logo_200_200/company-logo_200_200/0/1668860849984/livingindianews_logo?e=2147483647&v=beta&t=9Q69leZ_0a6XPi_BkPlyOiopHJ1_crh7OCnzHmEdZuU" group-title="INDIA PUNJABI NEWS",IN | PB | LIVING INDIA-NEWS
+#EXTINF:-1 tvg-id="101016" tvg-name="IN | PB | LIVING INDIA-NEWS" tvg-logo="https://logo.timdb.site:2053/logo/IR/IN_LIVING INDIA.png" group-title="INDIA PUNJABI NEWS",IN | PB | LIVING INDIA-NEWS
 http://5gtv.online:80/live/164882/828282/101016.ts
-#EXTINF:-1 tvg-id="101009" tvg-name="IN | PB | MH ONE NEWS" tvg-logo="https://mhone.in/wp-content/uploads/2026/02/logo_6657fd2fafbc20-72263395.png" group-title="INDIA PUNJABI NEWS",IN | PB | MH ONE NEWS
+#EXTINF:-1 tvg-id="101009" tvg-name="IN | PB | MH ONE NEWS" tvg-logo="https://logo.timdb.site:2053/logo/IR/IN_Mh_one.png" group-title="INDIA PUNJABI NEWS",IN | PB | MH ONE NEWS
 http://5gtv.online:80/live/164882/828282/101009.ts
-#EXTINF:-1 tvg-id="162658" tvg-name="IN | PB | GTC NEWS HD" tvg-logo="" group-title="INDIA PUNJABI NEWS",IN | PB | GTC NEWS HD
+#EXTINF:-1 tvg-id="162658" tvg-name="IN | PB | GTC NEWS HD" tvg-logo="https://logo.timdb.site:2053/logo/IR/in_pb_gtc.png" group-title="INDIA PUNJABI NEWS",IN | PB | GTC NEWS HD
 http://5gtv.online:80/live/164882/828282/162658.ts
-#EXTINF:-1 tvg-id="162662" tvg-name="IN | PB | DAILY POST NEWS HD" tvg-logo="" group-title="INDIA PUNJABI NEWS",IN | PB | DAILY POST NEWS HD
+#EXTINF:-1 tvg-id="162662" tvg-name="IN | PB | DAILY POST NEWS HD" tvg-logo="https://logo.timdb.site:2053/logo/IR/in_pb_dalypost.png" group-title="INDIA PUNJABI NEWS",IN | PB | DAILY POST NEWS HD
 http://5gtv.online:80/live/164882/828282/162662.ts
 #EXTINF:-1 tvg-id="116831" tvg-name="====== INDIA ORIYA =======" tvg-logo="https://cdn.countryflags.com/thumbs/india/flag-3d-round-250.png" group-title="INDIA ORIYA",====== INDIA ORIYA =======
 http://5gtv.online:80/live/164882/828282/116831.ts
