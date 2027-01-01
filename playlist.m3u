@@ -705,16 +705,18 @@ http://5gtv.online:80/live/164882/828282/101893.ts
 http://5gtv.online:80/live/164882/828282/101886.ts
 #EXTINF:-1 tvg-id="zeeyuva.in" tvg-name="IN | MR | ZEE YUVA HD" tvg-logo="https://static.epg.best/in/ZeeYuva.in.png" group-title="INDIA MARATHI",IN | MR | ZEE YUVA HD
 http://5gtv.online:80/live/164882/828282/101894.ts
-#EXTINF:-1 tvg-id="zee24kalak.in" tvg-name="IN | MR | ZEE  24 TAAS" tvg-logo="https://static.epg.best/in/24Taas.in.png" group-title="INDIA MARATHI",IN | MR | ZEE  24 TAAS
+#EXTINF:-1 tvg-id="zee24kalak.in" tvg-name="IN | MR | ZEE  24 TAAS" tvg-logo="https://static.epg.best/in/24Taas.in.png" group-title="INDIA MARATHI NEWS",IN | MR | ZEE  24 TAAS
 http://5gtv.online:80/live/164882/828282/101896.ts
-#EXTINF:-1 tvg-id="sangeetmarathi.in" tvg-name="IN | MR | ABP MAR" tvg-logo="https://static.epg.best/in/ABPMajha.in.png" group-title="INDIA MARATHI",IN | MR | ABP MAR
+#EXTINF:-1 tvg-id="sangeetmarathi.in" tvg-name="IN | MR | ABP MAR" tvg-logo="https://static.epg.best/in/ABPMajha.in.png" group-title="INDIA MARATHI NEWS",IN | MR | ABP MAR
 http://5gtv.online:80/live/164882/828282/101892.ts
-#EXTINF:-1 tvg-id="news18lokmat.in" tvg-name="IN | MR | NEWS18 LOKMAT" tvg-logo="https://static.epg.best/in/News18India.in.png" group-title="INDIA MARATHI",IN | MR | NEWS18 LOKMAT
+#EXTINF:-1 tvg-id="news18lokmat.in" tvg-name="IN | MR | NEWS18 LOKMAT" tvg-logo="https://static.epg.best/in/News18India.in.png" group-title="INDIA MARATHI NEWS",IN | MR | NEWS18 LOKMAT
 http://5gtv.online:80/live/164882/828282/101890.ts
-#EXTINF:-1 tvg-id="tv9marathi.in" tvg-name="IN | MR | TV9 MARATHI HD" tvg-logo="https://d282wbz2keffpz.cloudfront.net/wp-content/uploads/2018/04/16001830/TV9_MARATHI-wecompress.com_.png" group-title="INDIA MARATHI",IN | MR | TV9 MARATHI HD
+#EXTINF:-1 tvg-id="tv9marathi.in" tvg-name="IN | MR | TV9 MARATHI HD" tvg-logo="https://d282wbz2keffpz.cloudfront.net/wp-content/uploads/2018/04/16001830/TV9_MARATHI-wecompress.com_.png" group-title="INDIA MARATHI NEWS",IN | MR | TV9 MARATHI HD
 http://5gtv.online:80/live/164882/828282/101891.ts
-#EXTINF:-1 tvg-id="skysportsnews.uk" tvg-name="IN | MR | NDTV HD" tvg-logo="" group-title="INDIA MARATHI",IN | MR | NDTV HD
+#EXTINF:-1 tvg-id="skysportsnews.uk" tvg-name="IN | MR | NDTV HD" tvg-logo="" group-title="INDIA MARATHI NEWS",IN | MR | NDTV HD
 http://5gtv.online:80/live/164882/828282/85602.ts
+#EXTINF:-1 tvg-id="eurosport2.uk" tvg-name="IN | MR | TOP NEWS HD" tvg-logo="" group-title="INDIA MARATHI NEWS",IN | MR | TOP NEWS HD
+http://5gtv.online:80/live/164882/828282/85618.ts
 #EXTINF:-1 tvg-id="colorsgujarati.in" tvg-name="IN | GJ | COLORS GUJARATI" tvg-logo="https://static.epg.best/in/ColorsGujarati.in.png" group-title="INDIA GUJARATI",IN | GJ | COLORS GUJARATI
 http://5gtv.online:80/live/164882/828282/101922.ts
 #EXTINF:-1 tvg-id="colorsgujarati.in" tvg-name="IN | GJ | COLORS GUJARATI HD" tvg-logo="https://static.epg.best/in/ColorsGujarati.in.png" group-title="INDIA GUJARATI",IN | GJ | COLORS GUJARATI HD
@@ -3741,7 +3743,7 @@ http://5gtv.online:80/live/164882/828282/109979.ts
 http://5gtv.online:80/live/164882/828282/109988.ts
 #EXTINF:-1 tvg-id="discoveryscience.uk" tvg-name="ENG NEWS || MSNBC HD" tvg-logo="https://static.epg.best/us/MSNBC.us.png" group-title="ENGLISH NEWS",ENG NEWS || MSNBC HD
 http://5gtv.online:80/live/164882/828282/86622.ts
-#EXTINF:-1 tvg-id="109989" tvg-name="ENG NEWS || NHK World" tvg-logo="https://static.epg.best/jp/NHKWorld.jp.png" group-title="ENGLISH NEWS",ENG NEWS || NHK World
+#EXTINF:-1 tvg-id="109989" tvg-name="ENG NEWS || NHK WORLD HD" tvg-logo="https://static.epg.best/jp/NHKWorld.jp.png" group-title="ENGLISH NEWS",ENG NEWS || NHK WORLD HD
 http://5gtv.online:80/live/164882/828282/109989.ts
 #EXTINF:-1 tvg-id="109984" tvg-name="ENG NEWS || DW NEWS HD" tvg-logo="https://static.epg.best/de/DeutscheWelleEn.de.png" group-title="ENGLISH NEWS",ENG NEWS || DW NEWS HD
 http://5gtv.online:80/live/164882/828282/109984.ts
